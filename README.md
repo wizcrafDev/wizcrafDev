@@ -2,7 +2,7 @@
 
 ### JavaScript Developer | Frontend Development | React
 
-I'm a Computer Science graduate and JavaScript developer with an interest in building practical, user-friendly web applications. I work primarily with JavaScript and React, with experience developing responsive interfaces, integrating APIs, and building backend services.
+JavaScript developer with an interest in building practical, user-friendly web applications. I work primarily with JavaScript and React, with experience developing responsive interfaces, integrating APIs, and building backend services.
 
 I enjoy solving problems through code, exploring how different parts of an application work together, and turning ideas into functional digital experiences.
 
