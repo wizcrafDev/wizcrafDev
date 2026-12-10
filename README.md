@@ -2,70 +2,83 @@
 
 ### JavaScript Developer | Frontend Development | React
 
-JavaScript developer with an interest in building practical, user-friendly web applications. I work primarily with JavaScript and React, with experience developing responsive interfaces, integrating APIs, and building backend services.
+I'm a Computer Science graduate and JavaScript developer interested in building practical, user-friendly web applications. My work includes developing responsive interfaces, integrating external APIs, implementing application functionality, and building backend services.
 
-I enjoy solving problems through code, exploring how different parts of an application work together, and turning ideas into functional digital experiences.
+I enjoy turning ideas into functional digital experiences, solving problems through code, and understanding how different parts of an application work together.
 
 ## Technical Skills
 
-- **Frontend:** JavaScript (ES6+), React, HTML5, CSS3, Tailwind CSS
-- **Backend:** Node.js, Express.js, REST APIs
+- **Frontend Development:** JavaScript (ES6+), React, HTML5, CSS3, Tailwind CSS
+- **Backend Development:** Node.js, Express.js, REST APIs
 - **Database:** PostgreSQL, Prisma ORM
 - **Tools:** Git, GitHub, Vite, Docker, Swagger
-- **Other:** API integration, Axios, React Query, Local Storage
+- **Additional Technologies:** JSON, Local Storage, Vercel Functions
 
 ## Featured Projects
 
-### [POPCORN – Movie Watchlist Application](https://github.com/wizcrafDev/WatchList-APP)
+### 1. [POPCORN – Movie Discovery & Watchlist Application](https://github.com/wizcrafDev/popcorn-movie-watchlist)
 
-A movie discovery and watchlist application built with React.
+A React-based movie discovery application that allows users to search for movies, explore detailed movie information, and manage a personal watchlist.
 
-- Integrated an external movie API to retrieve and display movie information.
-- Implemented data fetching and application state management.
-- Developed watchlist functionality with browser storage.
-- Built the interface using React, JavaScript and Tailwind CSS.
+**Key Features and Implementation:**
+- Integrated the OMDb API for movie search and information retrieval.
+- Developed a server-side API endpoint using Vercel Functions to handle requests to OMDb.
+- Implemented movie details, watchlist management, and watched-status functionality.
+- Used browser Local Storage to preserve watchlist data between sessions.
+- Built a responsive interface using React, JavaScript and Tailwind CSS.
+
+**Technologies:** React, JavaScript, Tailwind CSS, Vite, OMDb API, Vercel Functions.
 
 **Live Demo:** [View POPCORN](https://popcorn-movie-watchlist-omega.vercel.app/)
 
-### [Dessert Cart](https://github.com/wizcrafDev/Smart-Dessert-Cart)
+### 2. [Dessert Cart – Interactive Shopping Cart](https://github.com/wizcrafDev/Smart-Dessert-Cart)
 
-A responsive shopping cart application built with HTML, CSS and vanilla JavaScript.
+A responsive dessert shopping application built with HTML, CSS and vanilla JavaScript.
 
-- Developed interactive product and shopping cart functionality.
-- Structured product information using JSON.
-- Implemented cart persistence using Local Storage.
-- Built a responsive interface for a smooth shopping experience.
+**Key Features and Implementation:**
+- Dynamically loaded product information from a JSON file.
+- Implemented shopping cart functionality, including adding items, adjusting quantities and removing products.
+- Automatically calculated item quantities and order totals.
+- Developed an order confirmation view with an order summary.
+- Used Local Storage to preserve cart contents across page refreshes.
+
+**Technologies:** HTML5, CSS3, JavaScript, JSON, Local Storage.
 
 **Live Demo:** [View Dessert Cart](https://wizcrafdev.github.io/Smart-Dessert-Cart/)
 
-### [Computer Gadgets Store API](https://github.com/wizcrafDev/computer-gadgets-store)
+### 3. [Computer Gadgets Store API](https://github.com/wizcrafDev/computer-gadgets-store)
 
-A backend development project focused on API development and database integration.
+A RESTful backend API for an e-commerce application focused on computer gadgets and accessories.
 
-- Built backend functionality using Node.js and Express.
-- Integrated PostgreSQL using Prisma ORM.
-- Worked with REST API endpoints and database operations.
-- Used Swagger for API documentation and testing.
+**Key Features and Implementation:**
+- Implemented user registration, login and JWT-based authentication.
+- Developed product management and shopping cart operations.
+- Built order management functionality, including inventory updates.
+- Integrated Paystack for payment initialization and transaction verification.
+- Used Prisma ORM for PostgreSQL database operations.
+- Documented API endpoints with Swagger/OpenAPI.
+
+**Technologies:** Node.js, Express 5, JavaScript, PostgreSQL, Prisma ORM, JWT, Paystack, Swagger.
 
 ## Areas of Interest
 
 - Frontend and React development
 - Full-stack JavaScript development
-- API development and integration
-- Responsive web applications
+- REST API development and integration
+- Responsive web application development
 - Backend services and database-driven applications
 
 ## Education
 
-**B.Sc. Computer Science**
+**Bachelor of Science (B.Sc.) in Computer Science**
 
-## Let's Connect
+## Contact
 
-I'm open to opportunities to contribute, collaborate, and grow through meaningful software development projects.
+I'm open to professional opportunities, collaborations, and projects where I can contribute to building useful software and continue developing as an engineer.
 
 - **Email:** [nickchukws@gmail.com](mailto:nickchukws@gmail.com)
 - **GitHub:** [@wizcrafDev](https://github.com/wizcrafDev)
 
 ---
 
-*Building useful things, writing better code, and growing through every project.*
+*Building practical solutions through code, creativity, and continuous improvement.*
